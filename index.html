@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz de Educação Física 🏆</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏆 Quiz de Educação Física</h1>
+
+    <!-- Abas -->
+    <div class="tabs">
+      <button class="tab-btn active" data-esporte="futebol">⚽ Futebol</button>
+      <button class="tab-btn" data-esporte="volei">🏐 Vôlei</button>
+      <button class="tab-btn" data-esporte="basquete">🏀 Basquete</button>
+      <button class="tab-btn" data-esporte="handebol">🤾 Handebol</button>
+    </div>
+
+    <!-- Início -->
+    <div id="start-container">
+      <button id="start-btn" class="btn start">Iniciar Quiz 🏁</button>
+    </div>
+
+    <!-- Quiz -->
+    <div id="quiz-container" class="hidden">
+      <div id="question-container"></div>
+      <div id="answers-container"></div>
+      <button id="next-btn" class="btn">Próxima Pergunta ➡️</button>
+    </div>
+
+    <!-- Resultado -->
+    <div id="result-container" class="hidden">
+      <h2 id="score"></h2>
+      <button id="restart-btn" class="btn">Jogar Novamente 🔁</button>
+    </div>
+  </div>
+
+  <script src="perguntas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
